@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  background-color: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* CARD DESIGN */
+.card {
+  background: #1e1e1e;
+  margin: 15px auto;
+  padding: 25px;
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* SPEED METER */
+.meter {
+  width: 120px;
+  height: 120px;
+  margin: 15px auto;
+}
+
+/* STATUS COLORS */
+.normalCard {
+  border: 2px solid green;
+}
+
+.warningCard {
+  border: 2px solid orange;
+}
+
+.dangerCard {
+  border: 2px solid red;
+}
+
+/* ALERT TEXT */
+.alerts {
+  margin-top: 20px;
+}
+
+.warning {
+  color: orange;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.danger {
+  color: red;
+  font-weight: bold;
+  font-size: 18px;
+}
